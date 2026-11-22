@@ -168,4 +168,4 @@ jobs:
           curl --fail-with-body --silent --show-error \
             --header 'Content-Type: application/json' \
             --data "$PAYLOAD" \
-            'https://addons-manifest.mistertick.workers.dev/'
+            'https://addons-manifest.rastrokit.workers.dev/'
