@@ -1,5 +1,11 @@
 # @gustavohps10/claude-theme
 
+## 0.2.4
+
+### Patch Changes
+
+- 0fb1e42: Atualiza o nome exibido do produto para Rastro.
+
 ## 0.2.3
 
 ### Patch Changes
