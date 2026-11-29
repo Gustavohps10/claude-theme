@@ -1,6 +1,6 @@
 {
   "name": "@gustavohps10/claude-theme",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "private": true,
   "description": "Claude theme for Rastro, with light and dark palettes.",
   "author": "Gustavo Henrique",
