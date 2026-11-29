@@ -1,10 +1,10 @@
 # Claude
 
-Claude theme for Mr. Tick, with light and dark palettes. This addon uses the published SDK and declares only the `theme` capability.
+Claude theme for Rastro, with light and dark palettes. This addon uses the published SDK and declares only the `theme` capability.
 
 ## Use the theme
 
-Install the `.tladdon` file through the Mr. Tick addon manager, then select **Claude** in the theme settings. The theme follows the application's light or dark mode. Installing the addon does not change the active theme automatically.
+Install the `.tladdon` file through the Rastro addon manager, then select **Claude** in the theme settings. The theme follows the application's light or dark mode. Installing the addon does not change the active theme automatically.
 
 ## Development
 
@@ -42,7 +42,7 @@ For subsequent releases, run `yarn changeset`, describe the change and commit th
 
 - Addon ID: `gustavohps10-claude`
 - Local theme ID: `claude`
-- Distribution: free, through GitHub Releases and the Mr. Tick addon catalog
-- [SDK reference](https://mistertick.com/docs)
+- Distribution: free, through GitHub Releases and the Rastro addon catalog
+- [SDK reference](https://www.rastrokit.dev/docs)
 
-The colors are inspired by Claude. This repository is a Mr. Tick extension and is not an official Anthropic project.
+The colors are inspired by Claude. This repository is a Rastro extension and is not an official Anthropic project.

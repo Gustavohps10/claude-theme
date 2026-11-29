@@ -2,7 +2,7 @@
   "name": "@gustavohps10/claude-theme",
   "version": "0.2.3",
   "private": true,
-  "description": "Claude theme for Mr. Tick, with light and dark palettes.",
+  "description": "Claude theme for Rastro, with light and dark palettes.",
   "author": "Gustavo Henrique",
   "license": "MIT",
   "type": "module",
@@ -22,13 +22,13 @@
     "lint:fix": "eslint . --fix",
     "test": "vitest run",
     "test:unit": "vitest run",
-    "validate": "mr-tick validate ./",
-    "sync:manifest": "mr-tick sync ./",
-    "pkg": "mr-tick pkg ./",
+    "validate": "rastro validate ./",
+    "sync:manifest": "rastro sync ./",
+    "pkg": "rastro pkg ./",
     "changeset": "changeset"
   },
   "dependencies": {
-    "@mr-tick/sdk": "^0.15.0"
+    "@rastrokit/sdk": "^0.15.2"
   },
   "devDependencies": {
     "@changesets/cli": "^2.29.6",

@@ -5,7 +5,7 @@ capabilities:
   - theme
 author: Gustavo Henrique
 shortDescription: Claude theme with light and dark palettes
-description: Customize Mr. Tick with Claude colors while preserving the application's light and dark modes.
+description: Customize Rastro with Claude colors while preserving the application's light and dark modes.
 iconUrl: https://raw.githubusercontent.com/Gustavohps10/claude-theme/main/icon.png
 sourceUrl: https://github.com/Gustavohps10/claude-theme
 homepage: https://github.com/Gustavohps10/claude-theme#readme

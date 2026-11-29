@@ -1,4 +1,4 @@
-import type { AddonContext, IAddon } from '@mr-tick/sdk'
+import type { AddonContext, IAddon } from '@rastrokit/sdk'
 
 import css from '../globals.css'
 

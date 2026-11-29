@@ -1,6 +1,6 @@
 import fs from 'node:fs'
 
-import type { AddonContext, AddonTheme } from '@mr-tick/sdk'
+import type { AddonContext, AddonTheme } from '@rastrokit/sdk'
 import { describe, expect, it, vi } from 'vitest'
 
 import ClaudeAddon from '../dist/index.js'
