@@ -1,5 +1,11 @@
 # @gustavohps10/claude-theme
 
+## 0.3.0
+
+### Minor Changes
+
+- be7e35f: Upgrade `@rastrokit/sdk` to `^0.17.0` for compatibility with Rastro Desktop 0.18+.
+
 ## 0.2.5
 
 ### Patch Changes
