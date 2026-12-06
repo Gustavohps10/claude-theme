@@ -1,6 +1,6 @@
 id: gustavohps10-claude
 name: Claude Theme
-version: 0.2.5
+version: 0.3.0
 capabilities:
   - theme
 author: Gustavo Henrique
@@ -15,16 +15,24 @@ tags:
   - dark
   - light
 tier: free
-downloadUrl: https://github.com/Gustavohps10/claude-theme/releases/download/v0.2.5/gustavohps10-claude-0.2.5.tladdon
-requiredApiVersion: '>=0.16.0'
-releaseDate: '2026-12-04'
+downloadUrl: https://github.com/Gustavohps10/claude-theme/releases/download/v0.3.0/gustavohps10-claude-0.3.0.tladdon
+requiredApiVersion: '>=0.17.0'
+releaseDate: '2026-12-06'
 changelog:
   - Release 0.1.0
 packages:
+  - version: 0.3.0
+    requiredApiVersion: '>=0.17.0'
+    releaseDate: '2026-12-06'
+    downloadUrl: https://github.com/Gustavohps10/claude-theme/releases/download/v0.3.0/gustavohps10-claude-0.3.0.tladdon
+    sha256: e4c48af07ae43c0df43348a34e97ffee7cf03b1716b61202cfb9b23fe8ce3845
+    size: 1748702
+    changelog:
+      - Release 0.1.0
   - version: 0.2.5
+    downloadUrl: https://github.com/Gustavohps10/claude-theme/releases/download/v0.2.5/gustavohps10-claude-0.2.5.tladdon
     requiredApiVersion: '>=0.16.0'
     releaseDate: '2026-12-04'
-    downloadUrl: https://github.com/Gustavohps10/claude-theme/releases/download/v0.2.5/gustavohps10-claude-0.2.5.tladdon
     sha256: 09c33c3cdc369b6e95da2a4463c4989e7bb211264b7852ed273d28f3d416b173
     size: 1748635
     changelog:
@@ -86,5 +94,5 @@ packages:
     changelog:
       - Release 0.1.0
 main: dist/index.js
-sha256: 09c33c3cdc369b6e95da2a4463c4989e7bb211264b7852ed273d28f3d416b173
-size: 1748635
+sha256: e4c48af07ae43c0df43348a34e97ffee7cf03b1716b61202cfb9b23fe8ce3845
+size: 1748702
