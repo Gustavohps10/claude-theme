@@ -16,7 +16,7 @@ tags:
   - light
 tier: free
 downloadUrl: https://github.com/Gustavohps10/claude-theme/releases/download/v0.3.0/gustavohps10-claude-0.3.0.tladdon
-requiredApiVersion: '>=0.17.0'
+requiredApiVersion: '>=0.18.0'
 releaseDate: '2026-12-06'
 changelog:
   - Release 0.1.0
