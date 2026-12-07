@@ -1,5 +1,11 @@
 # @gustavohps10/claude-theme
 
+## 0.3.1
+
+### Patch Changes
+
+- 56c57bd: Upgrade `@rastrokit/sdk` to `^0.18.0`.
+
 ## 0.3.0
 
 ### Minor Changes
