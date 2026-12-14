@@ -1,5 +1,11 @@
 # @gustavohps10/claude-theme
 
+## 0.3.4
+
+### Patch Changes
+
+- d24961d: Sign published Claude Theme packages so they can be installed with a Free account.
+
 ## 0.3.3
 
 ### Patch Changes
