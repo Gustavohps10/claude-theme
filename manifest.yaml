@@ -17,13 +17,13 @@ tags:
 tier: free
 main: dist/index.js
 downloadUrl: https://github.com/Gustavohps10/claude-theme/releases/download/v0.3.2/gustavohps10-claude-0.3.2.tladdon
-requiredApiVersion: '>=0.19.0'
+requiredApiVersion: '>=0.20.0'
 releaseDate: '2026-12-13'
 changelog:
   - Release 0.1.0
 packages:
   - version: 0.3.2
-    requiredApiVersion: '>=0.19.0'
+    requiredApiVersion: '>=0.20.0'
     releaseDate: '2026-12-13'
     downloadUrl: https://github.com/Gustavohps10/claude-theme/releases/download/v0.3.2/gustavohps10-claude-0.3.2.tladdon
     sha256: 29bccb28b6f8cbfafcb07c019809018aaa1d7226eac7d3a364736d6efdcae3ee
