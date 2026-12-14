@@ -1,5 +1,12 @@
 # @gustavohps10/claude-theme
 
+## 0.3.3
+
+### Patch Changes
+
+- ebf2338: Atualiza @rastrokit/sdk e
+  equiredApiVersion para >=0.20.0.
+
 ## 0.3.2
 
 ### Patch Changes
