@@ -1,5 +1,11 @@
 # @gustavohps10/claude-theme
 
+## 0.3.7
+
+### Patch Changes
+
+- 295459f: Update @rastrokit/sdk dependency to ^0.22.0.
+
 ## 0.3.6
 
 ### Patch Changes
