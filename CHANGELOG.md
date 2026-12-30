@@ -1,5 +1,11 @@
 # @gustavohps10/claude-theme
 
+## 0.3.8
+
+### Patch Changes
+
+- 93acfa8: Update `@rastrokit/sdk` to `^0.23.0` and `requiredApiVersion` to `>=0.23.0`.
+
 ## 0.3.7
 
 ### Patch Changes
